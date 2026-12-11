@@ -10,7 +10,7 @@ A clean, card-based theme for Obsidian, in light and dark. / Tema de tarjetas li
 - Adjustable in **Style Settings**: margins, corners, opacity, background, optional glass effect.
 
 ## Install
-Settings → Appearance → Themes → Browse → "Kami Theme" (once approved), or copy `theme.css` and `manifest.json` into `.obsidian/themes/Kami Theme/`.
+Settings → Appearance → Themes → Browse → "Kami" (once approved), or copy `theme.css` and `manifest.json` into `.obsidian/themes/Kami/`.
 
 ## Recommended plugins (optional)
 - **Style Settings**: to tweak the theme.
