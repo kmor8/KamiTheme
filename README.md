@@ -15,10 +15,16 @@ Settings → Appearance → Themes → Browse → "Kami Theme" (once approved), 
 ## Recommended plugins (optional)
 - **Style Settings**: to tweak the theme.
 - **File Explorer++**: folder counters and pins.
-- **Pretty Properties**: banners and icons, Notion style.
-- **Kami UI**: search/command bar, panel buttons and background picker (https://github.com/kmor8/Kami-Obsidian).
+
+### For images, banners and icons
+- **Pretty Properties**: banner and icon from the `banner:` / `icon:` properties, Notion style.
+- **Iconize** (`obsidian-icon-folder`): icons on folders, files, tabs and titles.
+- **Image Converter**: resize, align and convert images (the theme hides its hover handles on banners).
 
 Without them the theme still works; those parts just look standard.
+
+## My plugins
+- **Kami UI**: search/command bar, panel buttons and background picker (color or image). Also has "Modo capturas" and "Guardar captura" commands.
 
 ## License
 MIT
